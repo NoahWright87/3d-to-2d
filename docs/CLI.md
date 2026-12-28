@@ -1,12 +1,21 @@
 # The command line
 
 ```
-npx github:NoahWright87/3d-to-2d <command>
+npx --yes --allow-git=all github:NoahWright87/3d-to-2d <command>
 ```
 
-Needs Node 22+ and Chrome (or Chromium). Set `CHROME_PATH` if it isn't found. The first run builds the tool,
-which takes a few seconds more. For a script that must keep giving the same result, pin a commit:
-`npx --yes github:NoahWright87/3d-to-2d#<commit> …`. In a checkout, use `node cli/3d-to-2d.mjs`.
+Needs Node 22+ and Chrome (or Chromium). Set `CHROME_PATH` if it isn't found. The first run downloads and builds the
+tool, which takes about 20 seconds.
+
+For a script that must keep giving the same result, pin a commit:
+
+```
+npx --yes --allow-remote=all https://github.com/NoahWright87/3d-to-2d/archive/<commit>.tar.gz <command>
+```
+
+The `--allow-…` part lets this one command run a tool that isn't in npm's registry; npm 12 refuses otherwise. Pin with
+the archive address, not `github:…#<commit>`: that fails in npm 10, which comes with Node 22. In a checkout, use
+`node cli/3d-to-2d.mjs`.
 
 `--help` lists every option.
 
@@ -16,13 +25,13 @@ which takes a few seconds more. For a script that must keep giving the same resu
    materials and warnings as JSON.
 
    ```
-   npx github:NoahWright87/3d-to-2d inspect hero.glb
+   npx --yes --allow-git=all github:NoahWright87/3d-to-2d inspect hero.glb
    ```
 
 2. **Render one animation** and look at the PNG.
 
    ```
-   npx github:NoahWright87/3d-to-2d render hero.glb --clips Walk --out sprites
+   npx --yes --allow-git=all github:NoahWright87/3d-to-2d render hero.glb --clips Walk --out sprites
    ```
 
 3. **Fix what is off** (table below), then render the rest: `--clips all`, or a list.
@@ -40,7 +49,7 @@ which takes a few seconds more. For a script that must keep giving the same resu
 Animations in other files (Mixamo's, for example) must be for the same skeleton: bones are matched by name.
 
 ```
-npx github:NoahWright87/3d-to-2d render hero.fbx --animations walk.fbx --animations run.fbx
+npx --yes --allow-git=all github:NoahWright87/3d-to-2d render hero.fbx --animations walk.fbx --animations run.fbx
 ```
 
 ## What you get
@@ -113,7 +122,7 @@ Keep the command in the project, commit the sprites it makes, and pin the versio
 
 ```json
 "scripts": {
-  "sprites": "npx --yes github:NoahWright87/3d-to-2d#<commit> render art/hero.glb --clips all --out assets/hero"
+  "sprites": "npx --yes --allow-remote=all https://github.com/NoahWright87/3d-to-2d/archive/<commit>.tar.gz render art/hero.glb --clips all --out assets/hero"
 }
 ```
 

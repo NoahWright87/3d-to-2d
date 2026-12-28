@@ -12,6 +12,15 @@
   "bin": {
     "3d-to-2d": "cli/3d-to-2d.mjs"
   },
+  "files": [
+    "cli",
+    "src",
+    "public",
+    "examples",
+    "*.html",
+    "vite.config.ts",
+    "tsconfig.json"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

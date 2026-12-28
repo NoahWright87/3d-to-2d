@@ -101,7 +101,7 @@ export function complete(given: Partial<Settings>): Settings {
 export function command(s: Settings, model: string, animations: readonly string[]): string {
   const quote = (v: string): string =>
     /^[\w./:=,@+-]+$/.test(v) ? v : `'${v.replaceAll("'", "'\\''")}'`;
-  const out = ['npx github:NoahWright87/3d-to-2d render', quote(model)];
+  const out = ['npx --yes --allow-git=all github:NoahWright87/3d-to-2d render', quote(model)];
   const flag = (name: string, value: unknown, usual: unknown): void => {
     if (value !== usual) out.push(`--${name} ${quote(String(value))}`);
   };

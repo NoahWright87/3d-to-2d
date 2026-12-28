@@ -121,7 +121,7 @@ describe('settings', () => {
 
   it('become a command, with only what differs from usual', () => {
     expect(command({ ...DEFAULTS, clip: "Bob's walk", directions: 8 }, 'a.glb', ['b.fbx'])).toBe(
-      "npx github:NoahWright87/3d-to-2d render a.glb --animations b.fbx --clips 'Bob'\\''s walk' --directions 8",
+      "npx --yes --allow-git=all github:NoahWright87/3d-to-2d render a.glb --animations b.fbx --clips 'Bob'\\''s walk' --directions 8",
     );
   });
 });

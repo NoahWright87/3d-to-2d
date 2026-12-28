@@ -10,7 +10,7 @@ A posable soldier seen from straight above, with armor, guns, gear, vehicles, fa
 The game keeps a JSON list of what it wants; the kit renders it into compact sheets.
 
 ```
-npx github:NoahWright87/3d-to-2d soldier bake --config soldiers.json --out assets/soldiers
+npx --yes --allow-git=all github:NoahWright87/3d-to-2d soldier bake --config soldiers.json --out assets/soldiers
 ```
 
 | Option | |

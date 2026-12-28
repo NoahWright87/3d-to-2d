@@ -19,7 +19,7 @@ The converter runs in your browser. Models you open are not uploaded.
 For build scripts, other projects and AI agents. Needs Node 22+ and Chrome:
 
 ```
-npx github:NoahWright87/3d-to-2d render hero.glb --clips Walk,Run --view isometric --directions 8 --out assets/hero
+npx --yes --allow-git=all github:NoahWright87/3d-to-2d render hero.glb --clips Walk,Run --view isometric --directions 8 --out assets/hero
 ```
 
 Set it up by hand on the web page, then press **Copy command** to get the same sheet from a script.
