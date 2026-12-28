@@ -1,0 +1,27 @@
+# Publishes main, and a preview of every pull request: https://github.com/NoahWright87/actions
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, reopened, synchronize, closed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  site:
+    # TODO: @main once NoahWright87/actions#1 is merged.
+    uses: NoahWright87/actions/.github/workflows/pages-site.yml@claude/cool-johnson-t07kjt
+    with:
+      title: 3D to 2D
+      links: |
+        Converter | ./
+        Mannequin walking, isometric | ?model=mannequin&clip=Walk_Loop&view=isometric&directions=8
+        A prop: couch | ?model=kaykit-couch-pillows&view=three-quarter
+        Soldier kit | soldier.html
+        How to use it | help.html
+        For AI agents | llms.txt

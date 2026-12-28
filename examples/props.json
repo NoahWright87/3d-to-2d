@@ -1,0 +1,29 @@
+{
+  "pxPerMeter": 100,
+  "props": {
+    "breakfast_table": {
+      "w": 64,
+      "h": 64,
+      "parts": [
+        {
+          "model": "furniture/table_medium_long.gltf",
+          "x": 0,
+          "y": 12,
+          "w": 64,
+          "h": 40,
+          "height": 38
+        },
+        { "model": "furniture/chair_A_wood.gltf", "x": 22, "y": 0, "w": 20, "h": 17, "height": 45 },
+        {
+          "model": "furniture/chair_A_wood.gltf",
+          "x": 22,
+          "y": 47,
+          "w": 20,
+          "h": 17,
+          "height": 45,
+          "turn": 2
+        }
+      ]
+    }
+  }
+}
