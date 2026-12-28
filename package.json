@@ -1,0 +1,42 @@
+{
+  "name": "3d-to-2d",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turn 3D models and their animations into 2D sprite sheets, in the browser or from the command line.",
+  "license": "BSD-2-Clause",
+  "repository": "github:NoahWright87/3d-to-2d",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "3d-to-2d": "cli/3d-to-2d.mjs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run src",
+    "test:cli": "node --test test/*.test.mjs",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1",
+    "pngjs": "^7.0.0",
+    "three": "^0.188.0",
+    "vite": "^8.4.6"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  }
+}

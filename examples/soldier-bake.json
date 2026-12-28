@@ -1,0 +1,18 @@
+{
+  "fps": 12,
+  "colors": 32,
+  "expect": { "pxPerMeter": 100 },
+  "moves": {
+    "stand": { "aimed": true },
+    "walk": { "clip": "Walk_Loop", "loop": true, "pinned": true },
+    "fire": { "action": "fire", "aimed": true }
+  },
+  "sheets": {
+    "wear_light": {
+      "kind": "wear",
+      "armor": "light",
+      "layers": { "body": ["stand", "walk"], "vest": ["stand"], "helmet": ["stand"] }
+    },
+    "arms_light_smg": { "kind": "arms", "armor": "light", "gun": "smg", "moves": ["stand", "fire"] }
+  }
+}

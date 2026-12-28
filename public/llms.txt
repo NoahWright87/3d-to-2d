@@ -1,0 +1,30 @@
+# 3d-to-2d
+
+> Turns 3D models (.glb, .gltf, .fbx) and their animations into 2D sprite sheets (PNG + JSON).
+> For AI agents: use the command line. It needs Node 22+ and Chrome or Chromium (set CHROME_PATH if not found).
+
+## Do this
+
+1. `npx --yes github:NoahWright87/3d-to-2d inspect <model>`: JSON with animations, materials, size and warnings. Add `--animations <file>` for animations in other files. No model? `library` lists the built-in ones; use `library:mannequin` as <model>.
+2. Choose the camera from how the game looks: `--view top` (straight down; the game turns the sprite, 1 direction), `three-quarter`, `isometric` (use `--directions 8`) or `side` (`--directions 1`, mirror for left). `--px-per-meter` sets the scale; `--frame` forces a frame size.
+3. Render one animation: `npx --yes github:NoahWright87/3d-to-2d render <model> --clips <name> --view <view> --directions <n> --out <dir>`
+4. **Open the PNG and look at it.** Facing the wrong way: `--forward -z` (or +x, -x). Wrong size: `--height <metres>`. Cut off: don't set `--frame`, or make it larger.
+5. Render the rest with `--clips all` or a list. Load frames with the JSON next to each PNG: frameWidth, frameHeight, frames, fps, loop, anchor, and per direction `start` (first frame number) and `name` (compass point on screen; `s` faces the viewer).
+6. Put the exact command in the project's scripts, pinned: `github:NoahWright87/3d-to-2d#<commit>`. Commit the sprites; don't make them in every build.
+
+Exit code 0 means it worked. Otherwise stderr says what is wrong and what to try.
+
+## Licenses
+
+Before committing a model to any public repo, check that its license allows redistributing the file itself. Mixamo, asset stores and paid packs usually don't, even when sprites made from them are fine: keep those files out of git. The built-in models are CC0.
+
+## Limits
+
+Extra animations need the same bone names as the model (no retargeting). No Draco or KTX2. Matte lighting only.
+
+## More
+
+- [Command line, JSON format, Phaser example, props](https://github.com/NoahWright87/3d-to-2d/blob/main/docs/CLI.md)
+- [Soldier kit: baking soldiers for a game](https://github.com/NoahWright87/3d-to-2d/blob/main/docs/SOLDIER-KIT.md)
+- [Adding built-in models](https://github.com/NoahWright87/3d-to-2d/blob/main/docs/ADDING-MODELS.md)
+- [The web page, for people](https://noahwright87.github.io/3d-to-2d/)

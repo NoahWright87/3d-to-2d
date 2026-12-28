@@ -1,0 +1,225 @@
+{
+  "packs": {
+    "quaternius": {
+      "work": "Universal Animation Library (Standard), Ultimate Gun Pack, Ultimate Modular Men",
+      "by": "Quaternius",
+      "license": "CC0-1.0",
+      "url": "https://quaternius.com/",
+      "evidence": "quaternius/License.txt",
+      "changes": "Split into body, animations and gear, and slimmed down"
+    },
+    "furniture": {
+      "work": "Furniture Bits 1.0",
+      "by": "Kay Lousberg (KayKit)",
+      "license": "CC0-1.0",
+      "url": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/tree/96d5930a8dbdb363409bbc2d3341718b00e17c9c",
+      "evidence": "furniture/LICENSE.txt"
+    },
+    "dungeon": {
+      "work": "Dungeon Remastered 1.0",
+      "by": "Kay Lousberg (KayKit)",
+      "license": "CC0-1.0",
+      "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/tree/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07",
+      "evidence": "dungeon/LICENSE.txt"
+    },
+    "kenney/furniture": {
+      "work": "Furniture Kit 2.0",
+      "by": "Kenney",
+      "license": "CC0-1.0",
+      "url": "https://kenney.nl/assets/furniture-kit",
+      "evidence": "kenney/furniture/License.txt"
+    },
+    "kenney/car": {
+      "work": "Car Kit 3.1",
+      "by": "Kenney",
+      "license": "CC0-1.0",
+      "url": "https://kenney.nl/assets/car-kit",
+      "evidence": "kenney/car/License.txt"
+    },
+    "kenney/building": {
+      "work": "Building Kit 1.0",
+      "by": "Kenney",
+      "license": "CC0-1.0",
+      "url": "https://kenney.nl/assets/building-kit",
+      "evidence": "kenney/building/License.txt"
+    }
+  },
+  "models": {
+    "mannequin": {
+      "label": "Mannequin (42 animations)",
+      "group": "Characters",
+      "file": "quaternius/mannequin.glb",
+      "animations": ["quaternius/animations.glb"]
+    },
+    "kaykit-armchair-pillows": {
+      "label": "Armchair pillows",
+      "group": "Furniture",
+      "file": "furniture/armchair_pillows.gltf"
+    },
+    "kaykit-bed-double-a": {
+      "label": "Bed double a",
+      "group": "Furniture",
+      "file": "furniture/bed_double_A.gltf"
+    },
+    "kaykit-book-set": {
+      "label": "Book set",
+      "group": "Furniture",
+      "file": "furniture/book_set.gltf"
+    },
+    "kaykit-book-single": {
+      "label": "Book single",
+      "group": "Furniture",
+      "file": "furniture/book_single.gltf"
+    },
+    "kaykit-cabinet-medium-decorated": {
+      "label": "Cabinet medium decorated",
+      "group": "Furniture",
+      "file": "furniture/cabinet_medium_decorated.gltf"
+    },
+    "kaykit-cabinet-small": {
+      "label": "Cabinet small",
+      "group": "Furniture",
+      "file": "furniture/cabinet_small.gltf"
+    },
+    "kaykit-chair-a-wood": {
+      "label": "Chair a wood",
+      "group": "Furniture",
+      "file": "furniture/chair_A_wood.gltf"
+    },
+    "kaykit-chair-stool-wood": {
+      "label": "Chair stool wood",
+      "group": "Furniture",
+      "file": "furniture/chair_stool_wood.gltf"
+    },
+    "kaykit-couch-pillows": {
+      "label": "Couch pillows",
+      "group": "Furniture",
+      "file": "furniture/couch_pillows.gltf"
+    },
+    "kaykit-lamp-table": {
+      "label": "Lamp table",
+      "group": "Furniture",
+      "file": "furniture/lamp_table.gltf"
+    },
+    "kaykit-table-medium-long": {
+      "label": "Table medium long",
+      "group": "Furniture",
+      "file": "furniture/table_medium_long.gltf"
+    },
+    "kenney-bathroomcabinetdrawer": {
+      "label": "Bathroom cabinet drawer",
+      "group": "Furniture",
+      "file": "kenney/furniture/bathroomCabinetDrawer.glb"
+    },
+    "kenney-bathtub": {
+      "label": "Bathtub",
+      "group": "Furniture",
+      "file": "kenney/furniture/bathtub.glb"
+    },
+    "kenney-bookcaseclosed": {
+      "label": "Bookcase closed",
+      "group": "Furniture",
+      "file": "kenney/furniture/bookcaseClosed.glb"
+    },
+    "kenney-dryer": {
+      "label": "Dryer",
+      "group": "Furniture",
+      "file": "kenney/furniture/dryer.glb"
+    },
+    "kenney-kitchencabinet": {
+      "label": "Kitchen cabinet",
+      "group": "Furniture",
+      "file": "kenney/furniture/kitchenCabinet.glb"
+    },
+    "kenney-kitchenfridgelarge": {
+      "label": "Kitchen fridge large",
+      "group": "Furniture",
+      "file": "kenney/furniture/kitchenFridgeLarge.glb"
+    },
+    "kenney-kitchensink": {
+      "label": "Kitchen sink",
+      "group": "Furniture",
+      "file": "kenney/furniture/kitchenSink.glb"
+    },
+    "kenney-shower": {
+      "label": "Shower",
+      "group": "Furniture",
+      "file": "kenney/furniture/shower.glb"
+    },
+    "kenney-trashcan": {
+      "label": "Trashcan",
+      "group": "Furniture",
+      "file": "kenney/furniture/trashcan.glb"
+    },
+    "kenney-washer": {
+      "label": "Washer",
+      "group": "Furniture",
+      "file": "kenney/furniture/washer.glb"
+    },
+    "kaykit-barrier": {
+      "label": "Barrier",
+      "group": "Props",
+      "file": "dungeon/barrier.gltf.glb"
+    },
+    "kaykit-box-large": {
+      "label": "Box large",
+      "group": "Props",
+      "file": "dungeon/box_large.gltf.glb"
+    },
+    "kaykit-column": {
+      "label": "Column",
+      "group": "Props",
+      "file": "dungeon/column.gltf.glb"
+    },
+    "kaykit-crates-stacked": {
+      "label": "Crates stacked",
+      "group": "Props",
+      "file": "dungeon/crates_stacked.gltf.glb"
+    },
+    "kaykit-stairs-wood": {
+      "label": "Stairs wood",
+      "group": "Props",
+      "file": "dungeon/stairs_wood.gltf.glb"
+    },
+    "kaykit-table-long": {
+      "label": "Table long",
+      "group": "Props",
+      "file": "dungeon/table_long.gltf.glb"
+    },
+    "kenney-truck-flat": {
+      "label": "Truck flat",
+      "group": "Vehicles",
+      "file": "kenney/car/truck-flat.glb"
+    },
+    "kenney-truck": {
+      "label": "Truck",
+      "group": "Vehicles",
+      "file": "kenney/car/truck.glb"
+    },
+    "kenney-wheel-dark": {
+      "label": "Wheel dark",
+      "group": "Vehicles",
+      "file": "kenney/car/wheel-dark.glb"
+    },
+    "kenney-border": {
+      "label": "Border",
+      "group": "Building parts",
+      "file": "kenney/building/border.glb"
+    },
+    "kenney-column-thin": {
+      "label": "Column thin",
+      "group": "Building parts",
+      "file": "kenney/building/column-thin.glb"
+    },
+    "kenney-roof-flat-center": {
+      "label": "Roof flat center",
+      "group": "Building parts",
+      "file": "kenney/building/roof-flat-center.glb"
+    },
+    "kenney-roof-flat-square": {
+      "label": "Roof flat square",
+      "group": "Building parts",
+      "file": "kenney/building/roof-flat-square.glb"
+    }
+  }
+}

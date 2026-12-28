@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to use 3D to 2D</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        background: #161a1f;
+        color: #e7e9ec;
+        font:
+          16px/1.55 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 24px 20px 64px;
+      }
+      h1 {
+        line-height: 1.2;
+      }
+      h2 {
+        margin-top: 2em;
+        color: #ffd34d;
+        font-size: 1.2em;
+      }
+      a {
+        color: #9cc7ff;
+      }
+      li {
+        margin: 0.4em 0;
+      }
+      code {
+        background: #242a31;
+        padding: 0.1em 0.35em;
+        border-radius: 4px;
+        overflow-wrap: anywhere;
+      }
+      .table {
+        overflow-x: auto;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 8px 12px 8px 0;
+        border-bottom: 1px solid #39414a;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p><a href="./">← Converter</a></p>
+      <h1>Turn a 3D model into a sprite sheet</h1>
+      <p>
+        Want to see it work first?
+        <a href="./?model=mannequin&clip=Walk_Loop&view=isometric&directions=8"
+          >Open the walking mannequin</a
+        >
+        and press <b>Generate sprite sheet</b>.
+      </p>
+
+      <h2>Step by step</h2>
+      <ol>
+        <li>
+          <b>Open a model.</b> Drop a <code>.glb</code>, <code>.gltf</code> or <code>.fbx</code> on
+          the page, or pick a built-in one. If a <code>.gltf</code> has a <code>.bin</code> file or
+          textures beside it, select them all together.
+        </li>
+        <li>
+          <b>Pick an animation.</b> Are the animations in other files? Press
+          <b>Add animations…</b>
+        </li>
+        <li>
+          <b>Pick a view</b> to match your game's camera, and how many directions the character can
+          face.
+        </li>
+        <li>
+          <b>Check the size.</b> If the model is tiny or huge, type its real height in metres.
+          <b>Pixels per metre</b> sets how big the sprite is.
+        </li>
+        <li><b>Press Generate sprite sheet.</b> The result plays at the bottom of the page.</li>
+        <li>
+          <b>Press Save sheet.</b> You get a picture and a small <code>.json</code> file with the
+          frame size, number of frames and speed. Your game engine asks for those numbers.
+        </li>
+      </ol>
+      <p>Your files stay on your device. Nothing is uploaded.</p>
+
+      <h2>If something looks wrong</h2>
+      <div class="table">
+        <table>
+          <tr>
+            <th>What you see</th>
+            <th>What to do</th>
+          </tr>
+          <tr>
+            <td>It faces the wrong way</td>
+            <td>Change <b>Front of the model</b></td>
+          </tr>
+          <tr>
+            <td>It says files are missing</td>
+            <td>Open the model again and select its textures and <code>.bin</code> file with it</td>
+          </tr>
+          <tr>
+            <td>It says the animation is for another skeleton</td>
+            <td>
+              Animations only fit models with the same bone names. In Mixamo, upload your model
+              first and download the animations for it
+            </td>
+          </tr>
+          <tr>
+            <td>It says the file uses Draco</td>
+            <td>Export it again without compression. In Blender, untick Compression</td>
+          </tr>
+          <tr>
+            <td>The character walks out of the picture</td>
+            <td>Turn on <b>Stay on the spot</b></td>
+          </tr>
+          <tr>
+            <td>You only have a <code>.blend</code>, <code>.obj</code> or other file</td>
+            <td>Open it in Blender (free) and export it as glTF 2.0 (<code>.glb</code>)</td>
+          </tr>
+        </table>
+      </div>
+
+      <h2>Where to get models</h2>
+      <p>
+        <a href="https://quaternius.com/">Quaternius</a>,
+        <a href="https://kenney.nl/">Kenney</a> and
+        <a href="https://kaylousberg.com/">KayKit</a> give theirs away for any use, and made the
+        built-in ones here. For anything else, read its license: some allow sprites in your game but
+        not sharing the model file.
+      </p>
+
+      <h2>Teams and skins</h2>
+      <p>
+        Under <b>Colors to change in the game</b>, give a part a color slot. You then also get a
+        grey version and a mask, so your game can paint it any color without a sheet per color.
+      </p>
+
+      <h2>Many sheets, or an AI agent</h2>
+      <p>
+        <b>Copy command</b> gives you a line to paste in a terminal that makes the same sheet. Use
+        it in scripts, or give it to your AI agent together with
+        <a href="./llms.txt">these instructions for agents</a>. All options are in the
+        <a href="https://github.com/NoahWright87/3d-to-2d/blob/main/docs/CLI.md"
+          >command line guide</a
+        >.
+      </p>
+
+      <h2>The soldier kit</h2>
+      <p>
+        <a href="./soldier.html">A soldier you can pose</a>, seen from above, with armor, guns and
+        army colors. It was made for the game Army of One.
+      </p>
+    </main>
+  </body>
+</html>
